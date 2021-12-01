@@ -1,0 +1,6 @@
+How to use freeview
+
+source $FREESURFER_HOME/SetUpFreeSurfer.
+export FREESURFER_HOME=/Applications/freesurfer
+
+freeview
